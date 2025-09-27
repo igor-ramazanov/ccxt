@@ -182,7 +182,7 @@ export default class bitmex extends Exchange {
                         'user/checkReferralCode': 5,
                         'user/commission': 5,
                         'user/csa': 5,
-                        'user/depositAddress': 5,
+                        'user/depositAddressInformation': 5,
                         'user/executionHistory': 5,
                         'user/getWalletTransferAccounts': 5,
                         'user/margin': 5,
